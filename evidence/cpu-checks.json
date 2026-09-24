@@ -1,0 +1,8 @@
+{
+  "missing_assets_fail_before_model_import": true,
+  "application_level_socket_guard_self_test": true,
+  "torch_imported": false,
+  "gpu_checks_performed": false,
+  "missing_asset_exit_code": 1,
+  "missing_asset_error": "FileNotFoundError: Local model directory is missing: /home/demo/dev/aris_voice_control/Qwen-Local-Runtime/assets/nonexistent-model; run provisioning explicitly."
+}

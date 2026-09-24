@@ -1,0 +1,10 @@
+{
+  "uv_exit_code": 1,
+  "uv_output": "Checked 47 packages in 1ms\nFound 1 incompatibility\nThe package `nvidia-cusparselt-cu13` was built for a different platform\n",
+  "status": "passed_with_upstream_metadata_warning",
+  "package": "nvidia-cusparselt-cu13==0.8.0",
+  "wheel_metadata": "Wheel-Version: 1.0\nGenerator: setuptools (80.9.0)\nRoot-Is-Purelib: true\nTag: py3-none-manylinux2014_sbsa\n\n",
+  "library": "/home/demo/dev/aris_voice_control/Qwen-Local-Runtime/.venv/lib/python3.12/site-packages/nvidia/cusparselt/lib/libcusparseLt.so.0",
+  "elf_machine": "AArch64 (183)",
+  "note": "Vendor wheel unchanged. ARM64 ELF verified; actual GPU compatibility remains a separate smoke check."
+}

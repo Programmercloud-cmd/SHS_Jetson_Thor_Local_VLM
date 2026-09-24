@@ -1,0 +1,41 @@
+{
+  "path": "/home/demo/dev/aris_voice_control/Qwen-Local-Runtime/assets/fixtures/shapes.png",
+  "sha256": "7f76a12ad209df40b01223c25f37bb4cc1fc316a629abcae7af723334857549e",
+  "dimensions": [
+    512,
+    384
+  ],
+  "mode": "RGB",
+  "provenance": "Locally generated using Pillow by scripts/fixture.py; no external image or personal data.",
+  "generator_sha256": "19cb1e290720fcd5303857a1863682c0885865ca3065b46193acc5d67b041bdf",
+  "background": "white",
+  "left": {
+    "shape": "circle",
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "box": [
+      48,
+      112,
+      208,
+      272
+    ]
+  },
+  "right": {
+    "shape": "square",
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "box": [
+      304,
+      112,
+      464,
+      272
+    ]
+  },
+  "qualification": "Functional vision smoke test only; not real-world perception qualification."
+}

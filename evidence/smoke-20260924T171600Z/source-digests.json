@@ -1,0 +1,13 @@
+{
+  "scripts/check_environment.py": "d06f0730677229d42ac195f8a94945f1ba5631f6efc82ec277aa69054881c1ab",
+  "scripts/fixture.py": "19cb1e290720fcd5303857a1863682c0885865ca3065b46193acc5d67b041bdf",
+  "scripts/provision.py": "f3b7b114ffd297b5f32f2c1e08f4b16ec73e2ccb30d7a8cb0a11d555c6fe09df",
+  "scripts/smoke.py": "32fa607b770ecc61dff10b3d1bc8f59eef536568d2c36ff7545c96b232922ec9",
+  "scripts/setup.sh": "523ad4c6ce3044575dfd096ac566c52ceefc5342ae74acb3e657e630b351fe21",
+  "requirements.in": "24aec67005f15c5eb34cfba8c7a0f292b4d5683f7b816ecd395ea52460b37c8f",
+  "provisioning.in": "cb647e9a0530d2e88154b242d9ac79dffaa185e9620699d14f6b1d6ce0789fd4",
+  "requirements.lock": "9f2646cda19b1caf98aa263a31b85188f4b2f00d0bd52e0aa2dfd6045f5f26cc",
+  "provisioning.lock": "c9c1e0a5c09afe813a22ca91fdd80dc5600ffa4bc8b7beaf6db0c06be7b66d4b",
+  "model-manifest.json": "86c51df3bfa2f75ef52d4449ae18478bf3aefc9855a123684d2bd7dabe31ac00",
+  "fixture-manifest.json": "d2ca240b7867af0f4d0cd8fc73fa5b396753ab907bcae28b17afbf31b9275ccd"
+}

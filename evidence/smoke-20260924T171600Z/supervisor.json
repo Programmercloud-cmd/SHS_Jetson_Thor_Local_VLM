@@ -1,0 +1,11 @@
+{
+  "worker_pid": 74572,
+  "worker_exit_code": 0,
+  "termination": "normal",
+  "worker_process_absent": true,
+  "launch_to_exit_seconds": 28.78867501099967,
+  "command": [
+    "scripts/smoke.py",
+    "--gpu-window-confirmed"
+  ]
+}

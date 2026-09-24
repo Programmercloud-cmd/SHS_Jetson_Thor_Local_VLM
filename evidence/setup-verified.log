@@ -1,0 +1,14 @@
+Resolved 47 packages in 958ms
+Uninstalled 1 package in 76ms
+Installed 1 package in 379ms
+ ~ nvidia-cusparselt-cu13==0.8.0
+Using Python 3.12.3 environment at: .venv-provision
+Resolved 15 packages in 4ms
+Checked 15 packages in 0.17ms
+Checked 47 packages in 1ms
+Found 1 incompatibility
+The package `nvidia-cusparselt-cu13` was built for a different platform
+Accepted only the verified cuSPARSELt 0.8.0 SBSA metadata warning; vendor files unchanged.
+Using Python 3.12.3 environment at: .venv-provision
+Checked 15 packages in 0.74ms
+All installed packages are compatible

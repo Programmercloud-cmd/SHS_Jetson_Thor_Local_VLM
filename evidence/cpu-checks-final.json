@@ -1,0 +1,8 @@
+{
+  "recorded_utc": "2026-09-24T17:03:01.041227+00:00",
+  "missing_assets_fail_before_model_import": true,
+  "application_level_socket_guard_self_test": true,
+  "torch_imported": false,
+  "gpu_checks_performed": false,
+  "smoke_source_sha256": "2c80f22dfd7a98b062631945fb5c8a253a74ad2ac48fbfceb30f970601f65cc9"
+}

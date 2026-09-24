@@ -1,0 +1,194 @@
+{
+  "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+  "executable": "/home/demo/dev/aris_voice_control/Qwen-Local-Runtime/.venv/bin/python",
+  "packages": {
+    "sympy": {
+      "version": "1.14.0",
+      "license": "BSD"
+    },
+    "nvidia-cufft": {
+      "version": "12.0.0.61",
+      "license": "LicenseRef-NVIDIA-Proprietary"
+    },
+    "nvidia-cudnn-cu13": {
+      "version": "9.15.1.9",
+      "license": "LicenseRef-NVIDIA-Proprietary"
+    },
+    "nvidia-nvshmem-cu13": {
+      "version": "3.4.5",
+      "license": "LicenseRef-NVIDIA-Proprietary"
+    },
+    "typing_extensions": {
+      "version": "4.16.0",
+      "license": "PSF-2.0"
+    },
+    "tokenizers": {
+      "version": "0.22.2",
+      "license": null
+    },
+    "nvidia-cusparse": {
+      "version": "12.6.3.3",
+      "license": "LicenseRef-NVIDIA-Proprietary"
+    },
+    "packaging": {
+      "version": "26.3",
+      "license": "Apache-2.0 OR BSD-2-Clause"
+    },
+    "huggingface_hub": {
+      "version": "0.36.2",
+      "license": "Apache"
+    },
+    "cuda-bindings": {
+      "version": "13.0.3",
+      "license": "LicenseRef-NVIDIA-SOFTWARE-LICENSE"
+    },
+    "MarkupSafe": {
+      "version": "3.0.3",
+      "license": "BSD-3-Clause"
+    },
+    "numpy": {
+      "version": "2.5.3",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+    },
+    "requests": {
+      "version": "2.34.2",
+      "license": "Apache-2.0"
+    },
+    "nvidia-cufile": {
+      "version": "1.15.1.6",
+      "license": "LicenseRef-NVIDIA-Proprietary"
+    },
+    "psutil": {
+      "version": "7.2.1",
+      "license": "BSD-3-Clause"
+    },
+    "nvidia-cublas": {
+      "version": "13.1.0.3",
+      "license": "LicenseRef-NVIDIA-Proprietary"
+    },
+    "setuptools": {
+      "version": "84.0.0",
+      "license": "MIT"
+    },
+    "accelerate": {
+      "version": "1.12.0",
+      "license": "Apache"
+    },
+    "mpmath": {
+      "version": "1.3.0",
+      "license": "BSD"
+    },
+    "tqdm": {
+      "version": "4.70.1",
+      "license": "MPL-2.0 AND MIT"
+    },
+    "PyYAML": {
+      "version": "6.0.3",
+      "license": "MIT"
+    },
+    "pillow": {
+      "version": "12.1.0",
+      "license": "MIT-CMU"
+    },
+    "nvidia-cusparselt-cu13": {
+      "version": "0.8.0",
+      "license": "NVIDIA Proprietary Software"
+    },
+    "nvidia-nvjitlink": {
+      "version": "13.0.88",
+      "license": "LicenseRef-NVIDIA-Proprietary"
+    },
+    "idna": {
+      "version": "3.20",
+      "license": "BSD-3-Clause"
+    },
+    "torch": {
+      "version": "2.10.0+cu130",
+      "license": "BSD-3-Clause"
+    },
+    "nvidia-curand": {
+      "version": "10.4.0.35",
+      "license": "LicenseRef-NVIDIA-Proprietary"
+    },
+    "Jinja2": {
+      "version": "3.1.6",
+      "license": null
+    },
+    "regex": {
+      "version": "2026.9.10",
+      "license": "Apache-2.0 AND CNRI-Python"
+    },
+    "networkx": {
+      "version": "3.7",
+      "license": "BSD-3-Clause"
+    },
+    "filelock": {
+      "version": "4.0.3",
+      "license": "MIT"
+    },
+    "certifi": {
+      "version": "2026.7.22",
+      "license": "MPL-2.0"
+    },
+    "nvidia-cuda-runtime": {
+      "version": "13.0.96",
+      "license": "LicenseRef-NVIDIA-Proprietary"
+    },
+    "nvidia-cuda-cupti": {
+      "version": "13.0.85",
+      "license": "LicenseRef-NVIDIA-Proprietary"
+    },
+    "fsspec": {
+      "version": "2026.9.0",
+      "license": "BSD-3-Clause"
+    },
+    "urllib3": {
+      "version": "2.8.0",
+      "license": "MIT"
+    },
+    "nvidia-nccl-cu13": {
+      "version": "2.28.9",
+      "license": "LicenseRef-NVIDIA-Proprietary"
+    },
+    "charset-normalizer": {
+      "version": "3.5.1",
+      "license": "MIT"
+    },
+    "triton": {
+      "version": "3.6.0",
+      "license": null
+    },
+    "safetensors": {
+      "version": "0.8.0",
+      "license": null
+    },
+    "nvidia-cuda-nvrtc": {
+      "version": "13.0.88",
+      "license": "LicenseRef-NVIDIA-Proprietary"
+    },
+    "torchvision": {
+      "version": "0.25.0+cu130",
+      "license": "BSD"
+    },
+    "nvidia-cusolver": {
+      "version": "12.0.4.66",
+      "license": "LicenseRef-NVIDIA-Proprietary"
+    },
+    "cuda-pathfinder": {
+      "version": "1.8.2",
+      "license": "Apache-2.0"
+    },
+    "nvidia-nvtx": {
+      "version": "13.0.85",
+      "license": "Apache 2.0"
+    },
+    "transformers": {
+      "version": "4.57.6",
+      "license": "Apache 2.0 License"
+    },
+    "hf-xet": {
+      "version": "1.6.0",
+      "license": "Apache-2.0"
+    }
+  }
+}
